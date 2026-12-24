@@ -59,7 +59,7 @@ jobs:
           mkdir ./dist/sboms
 
       - name: Run `apko build`
-        uses: docker://cgr.dev/chainguard/apko@sha256:63d111005d84bb7048afb965071586d94345a60c22b3de366c806c5f1caf4810 # latest
+        uses: docker://cgr.dev/chainguard/apko@sha256:04091d503307c4218fe57975bf97db540494e9370a554d3df4695423cf1174e9 # latest
         with:
           args: >-
             build
