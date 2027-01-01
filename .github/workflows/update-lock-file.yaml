@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
 
       - name: Run `apko lock`
-        uses: docker://cgr.dev/chainguard/apko@sha256:63d111005d84bb7048afb965071586d94345a60c22b3de366c806c5f1caf4810 # latest
+        uses: docker://cgr.dev/chainguard/apko@sha256:d593e6db52af3a26ca8820f71ec8f231aac17a352c86cb9dcce7f3164a87ed29 # latest
         with:
           args: lock "${{ inputs.apko-config-file }}" --output "${{ inputs.apko-lock-file }}"
 
